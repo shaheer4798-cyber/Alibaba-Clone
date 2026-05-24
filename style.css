@@ -1,0 +1,2134 @@
+body{
+    margin: 0;
+    background-color: rgb(255, 251, 246);
+}
+
+.hero-section{
+    position: relative;
+    height: 120%;
+    padding-bottom: 10%;
+}
+
+.hero-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    position: absolute;
+}
+
+.nav-flex{
+    display: flex;
+    align-items: center;
+}
+
+
+nav{
+    /* background-color: rgb(253, 253, 253); */
+    padding: 2% 2%;
+}
+
+.logo{
+    width: 18%;
+    height: 0%;
+    translate: 0% -5%;
+}
+
+.search-bar{
+    margin-left: 2%; position: relative;
+    width: 35%;
+    height: 40px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(255, 115, 0);
+    border-radius: 5px;
+    padding-left: 1%;
+}
+
+
+.search-bar:hover{
+    transform: scale(1.03);
+    transition: all 0.3s ease;
+}
+
+.search-btn{
+    translate: -7% 0%;
+    width: 1.5%;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(255, 115, 0);
+    padding: .81% 0.70% 0.90% .70%;
+    border-radius: 0px 5px 5px 0px;
+}
+
+.search-btn:hover{
+    transform: scale(1.03);
+    transition: all 0.3s ease;
+}
+
+.fa-cart-plus{
+    margin-left: 2%;
+    position: relative;
+}
+
+.fa-cart-plus:hover{
+    text-shadow: 0px 0px 5px black;
+    transform: scale(1.1);
+    transition: all 0.5s ease;
+}
+
+
+.nav-btns{
+    display: flex;
+    align-items: center;
+}
+
+.nav-bar-btns{
+    display: flex; position: relative;
+    list-style: none;
+    gap: 20%; color: white;
+    margin-left: 8%;
+}
+
+.nav-li{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 540;
+}
+
+.home-btn{
+    text-decoration: none;
+    color: white;
+}
+
+.products-btn{
+    text-decoration: none;
+    color: white;
+}
+
+.sales-btn{
+    text-decoration: none;
+    color: white;
+}
+
+.about-btn{
+    text-decoration: none;
+    color: white;
+}
+
+.nav-li:hover{
+    scale: 1.1;
+    font-weight: bolder;
+    transition: all 0.2s ease;
+}
+
+.login-btn{
+    translate: 150% 0%;
+    background: none; color: white;
+    border-radius: 10px;
+    border: 1px solid rgb(255, 255, 255);
+    padding: 4% 10%;
+    font-weight: 540; font-size: 105%;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.login-btn:hover{
+    background-color: rgb(255, 115, 0);
+    border: none;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+@media all and (max-width: 1280px) {
+    .login-btn{translate: 120% 0%;}
+    ul{margin-left: 2%; margin-right: 2%; gap: 12%;}
+    .search-btn{padding: .80% 1%; translate: -15% 0%;}
+}
+@media all and (max-width: 1150px) {
+
+    .login-btn{translate: 80% 0%;padding: 2.5% 7%;}
+    .search-btn{padding: 1% 1%; translate: -15% 0%;}
+
+}
+
+@media all and (max-width: 1000px) {
+    .login-btn{translate: 70% 0%;}
+     ul{margin-left: 0%; translate: -10% 0%;}
+    .search-btn{padding: 1.30% 1%; translate: -15% 0%;}
+}
+
+@media all and (max-width: 800px) {
+    .search-btn{padding: 1.3% 1.3% 1.6% 1%; translate: -15% 0%;}
+}
+
+@media all and (max-width: 700px) {
+    .search-bar{width: 300px; height:30px; padding: 2.8% 0% 2.8% 2%;}
+    .search-btn{padding: 1.6% 1.6% 1.6% 1%; translate: -15% 0%;}
+}
+
+@media all and (max-width: 600px) {
+
+    .search-bar{width: 300px; height:30px; padding: 0% 0% 0% 2%;}
+    .search-btn{padding: 1% 2% 1% 1%; translate: -15% 0%;}
+}
+
+@media all and (max-width: 500px) {
+
+    .search-btn{padding: 1.3% 2.7% 1.3% 1%; translate: -15% 0%;}
+}
+
+@media all and (max-width: 375px) {
+
+    .search-btn{padding: 1.50% 4% 1.84% 2%; translate: -15% 0%;}
+}
+
+
+
+/* navbar-end-here */
+
+
+.hero-content{
+    position: relative;
+    margin-left: 5%;
+}
+
+.global-products{
+    font-family:Arial, Helvetica, sans-serif;
+    color: rgb(255, 145, 0);
+    margin-left: 5%; translate: 0% 375%;
+}
+
+.heading-1{
+    position: relative; top: 30px;
+    font-family:Arial, Helvetica, sans-serif; font-size: 320%;
+    padding-right: 60%; margin: 4% 5%;
+}
+
+.sell-anywhere{
+    color: rgb(255, 115, 0);
+}
+
+.heading-2{
+    font-family: Arial, Helvetica, sans-serif;
+    color: black; font-size: 175%;
+    margin-left: 9%;
+    letter-spacing: 0%;
+    translate: 0% -50%;
+}
+
+.para-1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 120%; font-weight: 499.9;
+    padding-right: 50%; margin-left: 5%; 
+    translate: 0% -25%;
+}
+
+.hero-btn{
+    font-family:Arial, Helvetica, sans-serif; font-weight: bolder;
+    font-size: 105%;
+    background-color: rgb(255, 115, 0); color: white;
+    border: none; border-radius: 10px;
+    padding: 1% 1.2%; margin: 0% 5%;
+    translate: 0% 0%;
+}
+
+.fa-chevron-right{
+    translate: 30% 80%;
+}
+
+.hero-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+@media all and (max-width: 1280px) {
+    .heading-1{padding-right: 60%; font-size: 300%;}
+}
+
+@media all and (max-width: 1120px) {
+    .global-products{font-size: 95%; translate: 0% 425%;}
+    .heading-1{padding-right: 58%; font-size: 280%;}
+    .heading-2{font-size: 150%;}
+}
+
+@media all and (max-width: 1000px) {
+
+    .heading-1{padding-right: 55%;font-size: 260%;}
+    .hero-img{width: 102%;}
+}
+
+@media all and (max-width: 870px) {
+    .global-products{font-size: 80%; translate: 0% 425%;}
+    .heading-1{padding-right: 55%; font-size: 230%; line-height: 100%;}
+    .hero-img{width: 110%;}
+    .heading-2{font-size: 125%; margin-top: 5.5%;}
+    .para-1{padding-right: 40%; font-size: 90%;}
+}
+
+@media all and (max-width: 747px) {
+    .hero-img{width: 110%;}
+    .heading-1{padding-right: 55%; font-size: 200%; line-height: 100%;}
+    .para-1{padding-right: 40%; font-size: 80%; translate: 0% -50%;}
+    .hero-btn{padding: 1% 2%; font-size: 90%;}
+}
+
+@media all and (max-width: 665px) {
+    .heading-1{padding-right: 50%; font-size: 200%;
+        line-height: 100%; margin-top: 3%;}
+    .global-products{font-size: 70%; translate: 0% 425%;}
+    .hero-img{width: 120%;}
+    .heading-2{font-size: 120%; margin-top: 7%;}
+}
+
+@media all and (max-width: 580px) {
+
+    .global-products{font-size: 70%; translate: 0% 400%;}
+    .heading-1{padding-right: 45%; font-size: 200%; line-height: 100%;}
+    .heading-2{font-size: 110%; margin-top: 7.5%;margin-left: 11%;}
+    .hero-img{width: 140%;}
+}
+
+@media all and (max-width: 500px) {
+    .hero-img{width: 150%;} .global-products{font-size: 70%; translate: 0% 425%;}
+    .heading-1{padding-right: 40%; font-size: 200%; line-height: 100%;}
+    .heading-2{font-size: 107%; margin-top: 8%;margin-left: 12%;}
+    .global-products{font-size: 68%; translate: 0% 375%;}
+    .para-1{padding-right: 30%; font-size: 80%; translate: 0% -25%;}
+
+}
+
+@media all and (max-width: 440px) {
+    .hero-img{width: 176%; height: 400px;}
+    .heading-1{padding-right: 40%; font-size: 175%; line-height: 100%;}
+    .heading-2{font-size: 105%; margin-top: 10%;margin-left: 12%;}
+    .global-products{font-size: 65%; translate: 0% 370%;}
+}
+
+@media all and (max-width: 375px) {
+    .hero-img{width: 185%; height: 50%;}
+    .heading-1{padding-right: 30%; font-size: 175%; line-height: 100%;}
+    .heading-2{font-size: 103%; margin-top: 11%; margin-left: 13%;}
+    .global-products{font-size: 60%; translate: 0% 350%;}
+    .para-1{padding-right: 20%; font-size: 75%; translate: 0% -25%;}
+    .hero-btn{font-size: 80%; padding: 2% 3%;}
+
+}
+
+.top-products{
+    margin: 15% 0%;
+    padding: 0% 0% 0% 3%;
+    width: 94%;
+}
+
+.heading-3{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 5%; margin-left: 0%;
+}
+
+.heading-4{
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 7%;
+}
+
+.cards{
+    display: flex;
+    height: 670px; width: 96%;
+    border-radius: 20px;
+    background-color: rgb(231, 231, 231);
+    padding: 4% 0% 0% 4%; gap: 2.5%;
+}
+
+.card1{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 85%; height: 64%;
+}
+
+.card1:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card1-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card1-img{
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card-title{
+    font-family:Arial, Helvetica, sans-serif;
+    
+}
+
+.free-delivery-icon{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 3%; font-size: 85%;
+    border-radius: 20px;
+}
+
+.label1{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight:550; margin-left: 5%;
+    translate: 0% -200%;
+}
+
+.card1-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -95%;
+}
+
+.price1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card1-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card1-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.card2-and-3{
+    display: flex;
+    flex-direction: column;
+    width: 85%;
+    height: 100%;
+}
+
+.card2{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 100%; height: 46%;
+}
+
+
+.card2:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+
+
+.card2-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -20%;
+}
+
+.card2-img{
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card2-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 100%;
+    
+}
+
+.label2{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight:550; font-size: 80%;
+    margin-left: 5%; translate: 0% -250%;
+}
+
+.card2-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -90%;
+}
+
+.price2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card2-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card2-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.card3{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 100%; height: 46%;
+    margin-top: 7%;
+}
+
+
+.card3:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+
+
+.card3-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5% 5% 5%;
+    translate: 0% -15%;
+}
+
+.card3-img{
+    width: 100%; height: 75%;
+    border-radius: 15px 15px 0px 0px;
+    
+}
+
+.card3-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    
+}
+
+.label3{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight:550; font-size: 100%;
+    padding-bottom: 2%;
+}
+
+.card3-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -90%;
+}
+
+.price3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card3-btn{
+    border: none; border-radius: 7px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 3%; font-size: 80%;
+}
+
+.card3-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.card4-and-5{
+    display: flex;
+    flex-direction: column;
+}
+
+.card4{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 90%; height: 46%;
+    /* translate: 0% -30%; */
+}
+
+
+
+.card4:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+
+.card4-flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2% 5%; 
+}
+
+
+.card4-img{
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+    
+}
+
+.card4-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 130%;
+    
+}
+
+.label4{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight:550; font-size: 100%;
+    translate: 0% -100%;
+}
+
+.card4-flex1{
+    translate: 0% -20%;
+}
+
+.card4-flex2{
+    translate: 0% -35%;
+}
+
+.price4{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card4-btn{
+    border: none; border-radius: 7px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 4% 8%; font-size: 90%;
+    margin-left: 17%; translate: 0% -50%;
+}
+
+.card4-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+
+
+.card5{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 90%; height: 46%;
+    margin-top: 4%;
+    /* translate: 0% -30%; */
+}
+
+
+.card5:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+
+
+.card5-flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2% 5%; translate: 0% -20%;
+}
+
+.card5-img{
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+    
+}
+
+.card5-content-left{
+    translate: 0% 0%;
+}
+
+.card5-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 150%;
+    
+}
+
+.label5{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight:550; font-size: 95%;
+    translate: 0% -100%;
+}
+
+.card5-content-right{
+    translate: 0% -5%;
+}
+
+.price5{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; font-size: 110%;
+}
+
+.card5-btn{
+    border: none; border-radius: 7px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 4% 8%; font-size: 90%;
+    margin-left: 12%; translate: 0% -110%;
+}
+
+.card5-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.alibaba-logo{
+    width: 24%; height: 182.5px;
+    border-radius: 15px;
+    translate: 0% -118%;
+    margin-left: 4%;
+}
+
+
+@media all and (max-width:1280px) {
+
+    .top-products{margin-top: 35%;}
+    .free-delivery-icon{font-size: 60%;}
+    .card-title{font-size: 105%;}
+    .card1{height: 380px;}
+
+    .card2{height: 310px;}
+    .card2-title{font-size: 110%;}
+    .label2{font-size: 105%; margin-top: 8%;}
+    .card2-flex2{flex-direction: column; align-items: center;justify-content:start; translate: 0% -90%;}
+    .card2-btn{font-size: 120%; margin-top: 2%;} .price2{font-size: 120%; margin: 0%;}
+
+    .card3{height: 310px;}
+    .card3-title{font-size: 110%; margin: 0%;} .card3-btn{font-size: 100%;} 
+    .card3-flex1{flex-direction: column; justify-content:start;
+        align-items: unset; translate: 0% 5%;}
+    .label3{margin: 0%; padding-bottom: 5%;translate: 0% -20%; font-size: 80%;}
+    .price3{font-size: 110%;}
+    .card3-flex2{translate: 0% -65%;}
+
+    .card4-title{font-size: 150%; margin: 0%;} .card4-btn{font-size: 110%; translate: 0% -60%;} 
+    .card4-flex1{translate: 0% -10%;}
+    .label4{font-size: 100%;}
+    .price4{font-size: 110%;}
+    .card4-flex2{translate: 0% -25%;}
+
+    .card5-title{font-size: 175%;} 
+    .card5-content-left{translate: 0% 3%;}
+    .label5{font-size: 107%;}
+    .price5{font-size: 140%;}
+    .card5-flex2{translate: 0% -25%;}
+    .card5-btn{font-size: 100%; padding: 5% 10%;} 
+    
+    .alibaba-logo{width: 23%; height: 235px; translate: 0% -115%;}
+}
+
+@media all and (max-width:992px) {
+    
+}
+
+
+
+@media all and (max-width:450px) {
+
+    .top-products{width: 650px; height: auto;
+            padding: 0% 6%; margin-top: 85%;}
+    .cards{display:flex; flex-direction: column;
+        height: 100%; width: 90%;padding: 5%;}
+    .heading-4{font-size: 200%;margin-top: 15%;}
+    .card1{ width: 100%; height: 765px;}
+    .card-title{font-size: 200%;}
+    .free-delivery-icon{font-size: 100%; padding: 2% 5%; border-radius: 15px;}
+    .label1{font-size: 150%;} .price1{font-size: 200%;}
+    .card1-btn{font-size: 150%; padding: 2% 6%;}
+    .card1-flex2{translate: 0% -100%;}
+    .alibaba-logo{display: none;}
+
+    .card2-and-3{width: 100%; margin-top: 7%;}
+    .card2{width: 100%; height: 580px;} .card2-title{font-size: 200%;}
+    .card2-flex2{flex-direction: row; justify-content: space-between;
+        translate: 0% -150%; align-items: end;}
+    .label2{font-size: 160%;margin-top: 4%;} .price2{font-size: 200%;}
+    .card2-btn{font-size: 160%;}
+
+    .card3{width: 100%; height: 580px;} .card3-title{font-size: 200%;}
+    .label3{font-size: 150%;} .price3{font-size: 200%;}
+    .card3-flex2{translate: 0% -80%;}
+    .card3-btn{font-size: 160%;}
+
+    .card4-and-5{width: 100%; margin-top: 7%;}
+    .card4{width: 100%; height: 400px;} .card4-title{font-size: 200%;}
+    .label4{font-size: 150%;} .price4{font-size: 150%;} .only-in{visibility: hide;}
+    .card4-btn{font-size: 150%;} .card4-flex2{translate: 0% -30%;}
+
+    .card5{width: 100%; height: 410px;} .card5-title{font-size: 200%;}
+    .label5{font-size: 150%;} .price5{font-size: 200%;}
+    .card5-flex2{translate: 0% -80%;}
+    .card5-btn{font-size: 150%;}
+
+}
+
+/* top-products-end */
+
+#sales{
+    translate: 0% -20%;
+}
+
+.heading-5{
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 5%;
+}
+
+.cards2{
+    display: flex;
+    height: 400px; width: 90%;
+    border-radius: 20px;
+    background-color: rgb(231, 231, 231);
+    padding: 1.8% 0% 0% 2%; gap: 2.5%;
+    margin: 0% 3.5%;
+}
+
+.card6{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 22.5%; height: 94%;
+}
+
+.card6:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card6-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card6-img{
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card6-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    
+}
+
+.sale-badge1{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 4%; font-size: 75%;
+    border-radius: 20px;
+}
+
+.old-price{
+    margin-left: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; color: rgb(80, 80, 80);
+    translate: 0% -200%; text-decoration: line-through;
+}
+
+.card6-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -130%;
+}
+
+.price6{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card6-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card6-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.card7{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 22.5%; height: 94%;
+}
+
+.card7:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card7-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card7-img{
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card7-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    
+}
+
+.sale-badge2{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 4%; font-size: 75%;
+    border-radius: 20px;
+}
+
+
+.old-price2{
+    margin-left: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; color: rgb(80, 80, 80);
+    translate: 0% -200%; text-decoration: line-through;
+}
+
+.card7-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -130%;
+}
+
+.price7{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card7-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card7-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.card8{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 22.5%; height: 94%;
+}
+
+.card8:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card8-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card8-img{
+    width: 100%; height: 73%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card8-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    
+}
+
+.sale-badge3{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 4%; font-size: 75%;
+    border-radius: 20px;
+}
+
+.old-price3{
+    margin-left: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; color: rgb(80, 80, 80);
+    translate: 0% -200%; text-decoration: line-through;
+}
+
+.card8-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -130%;
+}
+
+.price8{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card8-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card8-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.card9{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 22.5%; height: 94%;
+}
+
+.card9:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card9-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card9-img{
+    width: 100%; height: 73%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card9-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    
+}
+
+.sale-badge4{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 4%; font-size: 75%;
+    border-radius: 20px;
+}
+
+.old-price4{
+    margin-left: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; color: rgb(80, 80, 80);
+    translate: 0% -200%; text-decoration: line-through;
+}
+
+.card9-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -130%;
+}
+
+.price9{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card9-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card9-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+@media all and (max-width: 450px) {
+
+    .sales-section{width: 585px; margin-top: 50%;}
+    .heading-5{margin-top: 150%;}
+    .cards2{display:flex; flex-direction: column;
+        height: 100%; width: 100%;padding: 5%; margin: 0% 5%;}
+    .card6{width: 100%; height: 775px;} .card6-title{font-size: 250%;}
+    .old-price{font-size: 185%; translate: 0% -225%;} .price6{font-size: 250%;}
+    .card6-flex2{translate: 0% -130%;}
+    .card6-btn{font-size: 170%;}
+
+    .card7{width: 100%; height: 775px; margin-top: 5%;} .card7-title{font-size: 250%;}
+    .old-price2{font-size: 185%; translate: 0% -225%;} .price7{font-size: 250%;}
+    .card7-flex2{translate: 0% -130%;}
+    .card7-btn{font-size: 170%;}
+
+    .card8{width: 100%; height: 775px; margin-top: 5%;} .card8-title{font-size: 250%;}
+    .old-price3{font-size: 185%; translate: 0% -200%;} .price8{font-size: 250%;}
+    .card8-flex2{translate: 0% -120%;}
+    .card8-btn{font-size: 170%;}
+
+    .card9{width: 100%; height: 775px; margin-top: 5%;} .card9-title{font-size: 250%;}
+    .old-price4{font-size: 185%; translate: 0% -200%;} .price9{font-size: 250%;}
+    .card9-flex2{translate: 0% -120%;}
+    .card9-btn{font-size: 170%;}
+    
+}
+
+/* sales-section-end */
+
+.products-card-section{
+    display: flex; flex-direction: column;
+    height: 1260px; width: 90%;
+    border-radius: 20px;
+    background-color: rgb(231, 231, 231);
+    padding: 2% 0% 0% 2%;
+    margin: 0% 3.5%;
+}
+
+.heading-6{
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 5%;
+}
+
+.cards3{
+    display: flex;
+    padding: 1% 3% 0% 1%; 
+    gap: 2.5%;
+    margin: 0% 0%;
+}
+
+
+.card10{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 25%; height: 82%;
+}
+
+.card10:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card10-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card10-img{
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card10-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    
+}
+
+.sale-badge5{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 4%; font-size: 75%;
+    border-radius: 20px;
+}
+
+.old-price5{
+    margin-left: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; color: rgb(80, 80, 80);
+    translate: 0% -200%; text-decoration: line-through;
+}
+
+.card10-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -130%;
+}
+
+.price10{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card10-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card10-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.card11{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 25%; height: 82%;
+}
+
+.card11:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card11-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card11-img{
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card11-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    
+}
+
+.sale-badge6{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 4%; font-size: 75%;
+    border-radius: 20px;
+}
+
+
+.old-price6{
+    margin-left: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; color: rgb(80, 80, 80);
+    translate: 0% -215%; font-size: 75%;
+}
+
+.card11-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -115%;
+}
+
+.price11{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card11-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card11-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.card12{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 25%; height: 82%;
+}
+
+.card12:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card12-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card12-img{
+    width: 100%; height: 73%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card12-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    
+}
+
+.sale-badge7{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 4%; font-size: 75%;
+    border-radius: 20px;
+}
+
+.old-price7{
+    margin-left: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; color: rgb(80, 80, 80);
+    translate: 0% -200%; text-decoration: line-through;
+}
+
+.card12-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -130%;
+}
+
+.price12{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card12-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card12-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.card13{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 25%; height: 82%;
+}
+
+.card13:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card13-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card13-img{
+    width: 100%; height: 72.5%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card13-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    
+}
+
+.sale-badge8{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 4%; font-size: 75%;
+    border-radius: 20px;
+}
+
+.old-price8{
+    margin-left: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; color: rgb(80, 80, 80);
+    translate: 0% -210%;font-size: 90%;
+}
+
+.card13-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -130%;
+}
+
+.price13{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card13-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card13-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.cards4{
+    display: flex;
+    padding: 0% 0% 0% 0%;
+    gap: 2.5%; margin: 0% 3% 0% 1%;
+    translate: 0% -7%;
+}
+
+.card14{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 25%; height: 72%;
+}
+
+.card14:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card14-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card14-img{
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card14-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    
+}
+
+.sale-badge9{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 4%; font-size: 75%;
+    border-radius: 20px;
+}
+
+.old-price9{
+    margin-left: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; color: rgb(80, 80, 80);
+    translate: 0% -200%; text-decoration: line-through;
+}
+
+.card14-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -130%;
+}
+
+.price14{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card14-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card14-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.card15{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 25%; height: 72%;
+}
+
+.card15:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card15-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card15-img{
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card15-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 100%;
+    
+}
+
+.sale-badge10{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 4%; font-size: 70%;
+    border-radius: 20px;
+}
+
+
+.old-price10{
+    margin-left: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; color: rgb(80, 80, 80);
+    translate: 0% -180%; font-size: 90%;
+}
+
+.card15-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -110%;
+}
+
+.price15{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card15-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card15-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.card16{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 25%; height: 72%;
+}
+
+.card16:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card16-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card16-img{
+    width: 100%; height: 72.5%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card16-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    
+}
+
+.sale-badge11{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 4%; font-size: 75%;
+    border-radius: 20px;
+}
+
+.old-price11{
+    margin-left: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; color: rgb(80, 80, 80);
+    translate: 0% -200%; text-decoration: line-through;
+}
+
+.card16-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -130%;
+}
+
+.price16{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card16-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card16-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.card17{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 25%; height: 72%;
+}
+
+.card17:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card17-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card17-img{
+    width: 100%; height: 72.5%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card17-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 100%;
+    
+}
+
+.sale-badge12{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 4%; font-size: 75%;
+    border-radius: 20px;
+}
+
+.old-price12{
+    margin-left: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; color: rgb(80, 80, 80);
+    translate: 0% -200%; font-size: 90%;
+}
+
+.card17-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -130%;
+}
+
+.price17{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card17-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card17-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.cards5{
+    display: flex;
+    padding: 0% 0% 0% 0%;
+    gap: 2.5%; margin: 0% 3% 0% 1%;
+    translate: 0% -30%;
+}
+
+.card18{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 25%; height: 82%;
+}
+
+.card18:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card18-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card18-img{
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card18-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    
+}
+
+.sale-badge13{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 4%; font-size: 75%;
+    border-radius: 20px;
+}
+
+.old-price13{
+    margin-left: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; color: rgb(80, 80, 80);
+    translate: 0% -200%; text-decoration: line-through;
+}
+
+.card18-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -130%;
+}
+
+.price18{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card18-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card18-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.card19{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 25%; height: 82%;
+}
+
+.card19:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card19-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card19-img{
+    width: 100%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card19-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    
+}
+
+.sale-badge14{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 4%; font-size: 75%;
+    border-radius: 20px;
+}
+
+
+.old-price14{
+    margin-left: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; color: rgb(80, 80, 80);
+    translate: 0% -200%; text-decoration: line-through;
+}
+
+.card19-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -130%;
+}
+
+.price19{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card19-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card19-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.card20{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 25%; height: 82%;
+}
+
+.card20:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card20-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card20-img{
+    width: 100%; height: 72%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card20-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    
+}
+
+.sale-badge15{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 4%; font-size: 75%;
+    border-radius: 20px;
+}
+
+.old-price15{
+    margin-left: 5%; font-size: 95%;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(80, 80, 80);
+    translate: 0% -210%;
+}
+
+.card20-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -120%;
+}
+
+.price20{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card20-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card20-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+.card21{
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    width: 25%; height: 82%;
+}
+
+.card21:hover{
+        box-shadow: 1px 2px 7px black;
+        transform: scale(1.05);
+        transition: all 0.3s ease;
+}
+
+.card21-flex1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -10%;
+}
+
+.card21-img{
+    width: 100%; height: 72.5%;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.card21-title{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    
+}
+
+.sale-badge16{
+    background-color: rgb(0, 0, 0); color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 2% 4%; font-size: 75%;
+    border-radius: 20px;
+}
+
+.old-price16{
+    margin-left: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold; color: rgb(80, 80, 80);
+    translate: 0% -200%; text-decoration: line-through;
+}
+
+.card21-flex2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0% 5%; translate: 0% -130%;
+}
+
+.price21{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.card21-btn{
+    border: none; border-radius: 10px;
+    background-color: rgb(255, 115, 0); color: white;
+    font-family:Arial, Helvetica, sans-serif;
+    padding: 2% 5%; font-size: 110%;
+}
+
+.card21-btn:hover{
+    background-color: rgb(255, 94, 0);
+    transition: all 0.3s ease;
+}
+
+
+@media all and (max-width: 450px) {
+
+    .products-card-section{width: 600px; height: 100%; margin: 0% 0% 0% 10%; align-items: right;}
+    .heading-6{margin-left: 12%;}
+    .cards3{display:flex; flex-direction: column;
+        height: 100%; width: 100%;padding: 5%; padding-right: 5%;}
+    .card10{width: 88%; height: 725px;} .card10-title{font-size: 250%;}
+    .old-price5{font-size: 185%; translate: 0% -225%;} .price10{font-size: 250%;}
+    .card10-flex2{translate: 0% -130%;}
+    .card10-btn{font-size: 170%;}
+
+    .card11{width: 88%; height: 725px; margin-top: 5%;} .card11-title{font-size: 250%;}
+    .old-price6{font-size: 185%; translate: 0% -225%;} .price11{font-size: 250%;}
+    .card11-flex2{translate: 0% -130%;}
+    .card11-btn{font-size: 170%;}
+
+    .card12{width: 88%; height: 725px; margin-top: 5%;} .card12-title{font-size: 250%;}
+    .old-price7{font-size: 185%; translate: 0% -225%;} .price12{font-size: 250%;}
+    .card12-flex2{translate: 0% -130%;}
+    .card12-btn{font-size: 170%;}
+
+    .card13{width: 88%; height: 725px; margin-top: 5%;} .card13-title{font-size: 250%;}
+    .old-price8{font-size: 185%; translate: 0% -225%;} .price13{font-size: 250%;}
+    .card13-flex2{translate: 0% -130%;}
+    .card13-btn{font-size: 170%;}
+
+
+    .cards4{display:flex; flex-direction: column; translate: -1% -7%;
+        height: 100%; width: 100%;padding: 5%; margin-top: 30%;}
+        .card16{width: 88%; height: 725px;} .card16-title{font-size: 250%;}
+        .old-price11{font-size: 185%; translate: 0% -225%;} .price16{font-size: 250%;}
+        .card16-flex2{translate: 0% -130%;}
+        .card16-btn{font-size: 170%;}
+        
+        .card15{width: 88%; height: 725px;  margin-top: 5%;} .card15-title{font-size: 250%;}
+        .old-price10{font-size: 185%; translate: 0% -225%;} .price15{font-size: 250%;}
+        .card15-flex2{translate: 0% -130%;}
+        .card15-btn{font-size: 170%;}
+        
+        .card14{width: 88%; height: 725px;  margin-top: 5%;} .card14-title{font-size: 250%;}
+        .old-price9{font-size: 185%; translate: 0% -225%;} .price14{font-size: 250%;}
+        .card14-flex2{translate: 0% -130%;}
+        .card14-btn{font-size: 170%;}
+        
+    .card17{width: 88%; height: 725px;  margin-top: 5%;} .card17-flex1{translate: 0% -25%;}
+    .card17-title{font-size: 250%;}
+    .old-price12{font-size: 170%; translate: 0% -325%;} .price17{font-size: 250%;}
+    .card17-flex2{translate: 0% -150%;}
+    .card17-btn{font-size: 170%;}
+
+
+    .cards5{display:flex; flex-direction: column; translate: -1% -9%;
+        height: 100%; width: 100%;padding: 5%;}
+        .card18{width: 88%; height: 725px; margin-top: 7%;} .card18-title{font-size: 250%;}
+        .old-price13{font-size: 185%; translate: 0% -225%;} .price18{font-size: 250%;}
+        .card18-flex2{translate: 0% -130%;}
+        .card18-btn{font-size: 170%;}
+        
+        .card19{width: 88%; height: 725px;  margin-top: 7%;} .card19-title{font-size: 250%;}
+        .old-price14{font-size: 185%; translate: 0% -225%;} .price19{font-size: 250%;}
+        .card19-flex2{translate: 0% -130%;}
+        .card19-btn{font-size: 170%;}
+        
+        .card20{width: 88%; height: 725px;  margin-top: 7%;} .card20-title{font-size: 250%;}
+        .old-price15{font-size: 185%; translate: 0% -225%;} .price20{font-size: 250%;}
+        .card20-flex2{translate: 0% -130%;}
+        .card20-btn{font-size: 170%;}
+        
+    .card21{width: 88%; height: 725px; margin-top: 7%;}
+    .card21-title{font-size: 250%;}
+    .old-price16{font-size: 170%; translate: 0% -225%;} .price21{font-size: 250%;}
+    .card21-flex2{translate: 0% -120%;}
+    .card21-btn{font-size: 170%;}
+   
+}
+/* products-card-section-end */
+
+
+
+.about{
+    text-align: center;
+    margin-top: 20%; padding: 5%;
+    background-color: rgb(231, 231, 231);
+}
+
+.heading-7{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+.para-2{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 120%; padding: 0% 1%; text-align: center;
+}
+
+
+@media all and (max-width:425px) {
+
+    .about{width: 675px; margin-top: 50%;}
+    .para-2{font-size: 100%; padding: 0% 2%;}
+    
+}
+
+
+/* about-section-end */
+
+.footer-main-container{
+    background-color: rgb(250, 105, 0);
+    width: 90%; height: 400px;
+    margin-top: 20%; padding: 5%;
+    display: flex; align-items: center;
+    justify-content: space-between;
+}
+
+.right-content-footer{
+    display: flex; margin-right: 5%;
+    margin-top: 5%;
+}
+
+.right-content-footer2{
+    translate: 10% 0%;
+}
+
+.right-content-footer3{
+    translate: 20% 0%;
+}
+
+.left-logo-footer{
+    width: 25%; margin-top: 5%;
+}
+.alibaba-logo-footer{
+    width: 100%; margin-top: 5%;
+}
+
+.heading-footer{
+    font-family: Arial, Helvetica, sans-serif; color: white;
+}
+
+.ul-footer{
+    list-style: none;
+}
+
+.li-footer{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white; margin-top: 2%;
+}
+
+.ul-footer1{
+    translate: -22% 0%;
+}
+
+.ul-footer2{
+    translate: -17% 0%;
+}
+
+.heading-footer3{
+    margin-left: 18%;
+}
+
+
+
+
+@media all and (max-width:425px) {
+    
+    .footer-main-container{width:675px; height: 100%; margin-top: 50%;}
+    
+    .alibaba-logo-footer{margin-left: 15%;}
+
+    .right-content-footer{
+        margin-left: 15%;
+    }
+    
+    .right-content-footer2{
+        translate: 0% 0%;
+    }
+
+    .right-content-footer3{
+        translate: 0% 0%;
+    }
+
+
+}
